@@ -1,0 +1,88 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Build and packaging artifacts
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-wheel-metadata/
+
+# Test caches and coverage reports
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
+cover/
+.codex/
+.agent/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+.venv/
+env.bak/
+venv.bak/
+pythonenv*
+
+# Logs, databases, and temporary files
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.pid
+*.seed
+*.pid.lock
+.python-version
+
+# Jupyter notebooks and checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints*
+*.ipynb
+
+# Local configuration and secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.crt
+secrets.yaml
+config.ini
+
+# IDE and editor settings
+.vscode/
+*.code-workspace
+.history/
+
+# Local project artifacts
+local/
+.track_cache/
+tmp/
