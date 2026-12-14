@@ -23,6 +23,8 @@ Download `mc-flavtag-ttbar-medium.h5` from the [ATLAS JetSet record on CERN Open
 Run these commands from the repository root to train the disjoint 75/25 example. Replace the example JetSet path with the location of your downloaded file. The dry run shows the data split, seeds, and output directory.
 
 ```bash
+conda create -n post-refine python=3.11 pip
+conda activate post-refine
 python -m pip install -r requirements.txt
 export POST_REFINE_JETSET="/absolute/path/to/mc-flavtag-ttbar-medium.h5"
 export POST_REFINE_EXPERIMENT_CONFIG=configs/experiments/3m_75_25_disjoint_allocation.json
@@ -50,6 +52,8 @@ Choose an example by setting `POST_REFINE_EXPERIMENT_CONFIG` to its JSON path be
 To try the full evaluation workflow on CPU, run these commands from the repository root. The script uses the included JetSet sample and the [pretrained checkpoints](checkpoints/README.md#evaluate-the-bundled-models) for the disjoint example.
 
 ```bash
+conda create -n post-refine python=3.11 pip # if you didn't create it yet
+conda activate post-refine
 python -m pip install -r requirements.txt
 python tests/test_checkpoint_evaluation.py
 ```
